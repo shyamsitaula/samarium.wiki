@@ -25,7 +25,7 @@ to install Mbstring php extension. Use the tool provided by your operating syste
 
 ### Composer
 
-Composer needs to be installed. See composer installation details in [composer website](https://getcomposer.org/download/) if you want to know the details of composer installation for your operating system. Running below commands will install composer (Ubuntu).
+Composer needs to be installed. See composer installation details in [composer website](https://getcomposer.org/download/) if you want to know the details of composer installation for your operating system. Running below commands in terminal will install composer (in Ubuntu).
 
 `php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"`
 
