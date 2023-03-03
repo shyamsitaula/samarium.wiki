@@ -26,9 +26,24 @@ If you have renamed the root directory then use the name of the root directory i
 
 `npm run dev`
 
-## Create mysql database
+## Setup Mysql
 
-Next you need to create a mysql database for your web application. 
+Next you need to create a mysql database for your web application. Open your mysql server and run below command.
+
+Step 1: Create the mysql database for your application.
+
+`mysql> create database lv_khajanchi;`
+
+Step 2: If you want to create a new mysql user for your application create as below.
+
+`mysql> CREATE USER 'sammy'@'localhost' IDENTIFIED BY 'password';`
+
+
+Step 3: Now grant privileges to your mysql database to the user.
+
+`mysql> grant all privileges on db_name.* to db_user_name@localhost;
+
+Make sure you use replace `db_name` and `db_user_name` to actual db name and db user name.
 
 ## Create .env file
 
