@@ -23,6 +23,7 @@ If you have renamed the root directory then use the name of the root directory i
 ## Install npm dependencies through npm.
 
 `npm install`
+
 `npm run dev`
 
 ## Create mysql database
