@@ -35,6 +35,8 @@ Composer needs to be installed. See composer installation details in [composer w
 
 `php -r "unlink('composer-setup.php');"`
 
+`sudo mv composer.phar /usr/local/bin/composer`
+
 ## Installation 
 
 
