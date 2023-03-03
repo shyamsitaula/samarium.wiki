@@ -32,7 +32,7 @@ Next you need to create a mysql database for your web application. Open your mys
 
 Step 1: Create the mysql database for your application.
 
-`mysql> create database lv_khajanchi;`
+`mysql> create database db_name;`
 
 Step 2: If you want to create a new mysql user for your application create as below.
 
