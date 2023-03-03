@@ -41,6 +41,10 @@ Composer needs to be installed. See composer installation details in [composer w
 
 To install npm use the instructions in [nodejs website](https://nodejs.org/en/download/)
 
+### mysql
+
+Install mysql in your system.
+
 ## Installation 
 
 
