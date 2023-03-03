@@ -1,8 +1,4 @@
-Welcome to the khajanchi wiki!
-
-## Installation requirements
-
-### php dependencies 
+## php dependencies 
 
 Following php dependencies must be installed in order to run khajanchi.
 
@@ -23,7 +19,7 @@ Please use the tools available in your operating system to install above php dep
 
 to install Mbstring php extension. Use the tool provided by your operating system.
 
-### Composer
+## Composer
 
 Composer needs to be installed. See composer installation details in [composer website](https://getcomposer.org/download/) if you want to know the details of composer installation for your operating system. Running below commands in terminal will install composer (in Ubuntu).
 
@@ -37,11 +33,11 @@ Composer needs to be installed. See composer installation details in [composer w
 
 `sudo mv composer.phar /usr/local/bin/composer`
 
-### npm
+## npm
 
 To install npm use the instructions in [nodejs website](https://nodejs.org/en/download/)
 
-### mysql
+## mysql
 
 Install mysql in your system.
 
