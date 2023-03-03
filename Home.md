@@ -2,7 +2,9 @@ Welcome to the khajanchi wiki!
 
 ## Installation requirements
 
-Following dependencies must be installed in order to run khajanchi.
+### php dependencies 
+
+Following php dependencies must be installed in order to run khajanchi.
 
 * PHP >= 7.2.5
 * BCMath PHP Extension
