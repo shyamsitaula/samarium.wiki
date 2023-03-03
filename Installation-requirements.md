@@ -41,6 +41,4 @@ To install npm use the instructions in [nodejs website](https://nodejs.org/en/do
 
 Install mysql in your system.
 
-## Installation 
-
 
