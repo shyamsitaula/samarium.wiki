@@ -37,6 +37,10 @@ Composer needs to be installed. See composer installation details in [composer w
 
 `sudo mv composer.phar /usr/local/bin/composer`
 
+### npm
+
+To install npm use the instructions in [nodejs website](https://nodejs.org/en/download/)
+
 ## Installation 
 
 
