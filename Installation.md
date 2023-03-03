@@ -32,7 +32,7 @@ Next you need to create a mysql database for your web application.
 
 ## Create .env file
 
-Copy the .env.example file to .env and make required changes.
+Copy the .env.example file to .env and make required changes. Make sure you give the correct database name, database user and database password in the .env file.
 
 ## Generate application key
 
