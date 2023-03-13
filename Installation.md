@@ -54,6 +54,10 @@ Copy the .env.example file to .env and make required changes. Make sure you give
 
 `php artisan key:generate`
 
+## Launch the application
+
+`php artisan serve`
+
 
 
 
