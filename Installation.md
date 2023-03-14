@@ -52,7 +52,7 @@ Copy the .env.example file to .env and make required changes.
 
 `cp env.example .ev`
 
-Now, make sure you give the correct database name, database user and database password in the .env file.
+Make sure you give the correct database name, database user and database password in the .env file.
 
 
 ## Generate application key
