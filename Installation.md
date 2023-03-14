@@ -6,7 +6,9 @@ Once all the installation requirements have been met, follow the below steps to 
 
 ## Rename the application name (Optional)
 
-You can rename Khajanchi if you wish to. For example in Ubuntu use `mv khajanchi bizstore` to use `bizstore` as the project root directory name instead of `khajanchi`.
+Rename Khajanchi if you wish to.
+
+`mv khajanchi project_name`
 
 ## cd into khajanchi directory
 
