@@ -27,7 +27,9 @@ Rename Khajanchi if you wish to.
 ## Setup Mysql
 
 `mysql> CREATE DATABASE db_name;`
+
 `mysql> CREATE USER 'db_user_name'@'localhost' IDENTIFIED BY 'use_good_password';`
+
 `mysql> GRANT ALL PRIVILEGES ON db_name.* TO db_user_name@localhost;`
 
 Replace `db_name` and `db_user_name` to actual db name and db user name.
