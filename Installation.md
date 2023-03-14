@@ -12,11 +12,7 @@ Rename Khajanchi if you wish to.
 
 ## cd into khajanchi directory
 
-This command works for Ubuntu. Use appropriate command for your operating system.
-
-`cd khajanchi`
-
-If you have renamed the root directory then use the name of the root directory instead of `khajanchi`.
+`cd project_name`
 
 ## Install php dependencies through composer.
 
