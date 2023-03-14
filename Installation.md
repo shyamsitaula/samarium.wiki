@@ -32,7 +32,7 @@ Next you need to create a mysql database for your web application. Open your mys
 
 Step 1: Create the mysql database for your application.
 
-`mysql> create database db_name;`
+`mysql> CREATE DATABASE db_name;`
 
 
 Step 2: If you want to create a new mysql user for your application create as below.
@@ -42,7 +42,7 @@ Step 2: If you want to create a new mysql user for your application create as be
 
 Step 3: Now grant privileges to your mysql database to the user.
 
-`mysql> grant all privileges on db_name.* to db_user_name@localhost;`
+`mysql> GRANT ALL PRIVILEGES ON db_name.* TO db_user_name@localhost;`
 
 Make sure you use replace `db_name` and `db_user_name` to actual db name and db user name.
 
