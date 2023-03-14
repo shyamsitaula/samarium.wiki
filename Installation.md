@@ -50,7 +50,7 @@ Make sure you use replace `db_name` and `db_user_name` to actual db name and db 
 
 Copy the .env.example file to .env and make required changes.
 
-`cp env.example .ev`
+`cp env.example .env`
 
 Make sure you give the correct database name, database user and database password in the .env file.
 
