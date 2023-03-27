@@ -14,15 +14,15 @@ Rename Khajanchi if you wish to.
 
 `cd project_name`
 
-## Install php dependencies through composer.
+## Create .env file
 
-`composer install`
+`cp env.example .env`
 
-## Install npm dependencies through npm.
+Give correct database name, database user and database password in the .env file.
 
-`npm install`
+## Generate application key
 
-`npm run dev`
+`php artisan key:generate`
 
 ## Setup Mysql
 
@@ -34,15 +34,19 @@ Rename Khajanchi if you wish to.
 
 Replace `db_name` and `db_user_name` to actual db name and db user name.
 
-## Create .env file
+## Install php dependencies through composer.
 
-`cp env.example .env`
+`composer install`
 
-Give correct database name, database user and database password in the .env file.
+## Install npm dependencies through npm.
 
-## Generate application key
+`npm install`
 
-`php artisan key:generate`
+`npm run dev`
+
+
+
+
 
 ## Launch the application
 
