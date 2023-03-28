@@ -53,6 +53,14 @@ Give correct database name, database user and database password in the .env file
 
 `php artisan serve`
 
+## Use the application
+
+Thats it! If you completed all the steps above, then you can use the application now. To use application dashboard visit url 127.0.0.1:8000/dashboard. 
+
+To see the website built visit 127.0.0.1:8000 in browser.
+
+Hope you like it.
+
 
 
 
