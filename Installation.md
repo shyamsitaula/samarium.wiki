@@ -14,16 +14,6 @@ Rename Khajanchi if you wish to.
 
 `cd project_name`
 
-## Create .env file
-
-`cp env.example .env`
-
-Give correct database name, database user and database password in the .env file.
-
-## Generate application key
-
-`php artisan key:generate`
-
 ## Setup Mysql
 
 `mysql> CREATE DATABASE db_name;`
@@ -33,6 +23,12 @@ Give correct database name, database user and database password in the .env file
 `mysql> GRANT ALL PRIVILEGES ON db_name.* TO db_user_name@localhost;`
 
 Replace `db_name` and `db_user_name` to actual db name and db user name.
+
+## Create .env file
+
+`cp env.example .env`
+
+Give correct database name, database user and database password in the .env file.
 
 ## Install php dependencies through composer.
 
@@ -49,6 +45,9 @@ Replace `db_name` and `db_user_name` to actual db name and db user name.
 
 `php artisan migrate`
 
+## Generate application key
+
+`php artisan key:generate`
 
 ## Launch the application
 
