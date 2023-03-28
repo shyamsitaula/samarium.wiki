@@ -45,7 +45,9 @@ Replace `db_name` and `db_user_name` to actual db name and db user name.
 `npm run dev`
 
 
+## Run migrations.
 
+`php artisan migrate`
 
 
 ## Launch the application
