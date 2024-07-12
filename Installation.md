@@ -2,7 +2,7 @@ Once all the installation requirements have been met, follow the below steps to 
 
 ## Clone khajanchi code.
 
-`git clone https://github.com/oitcode/khajanchi.git`
+`git clone https://github.com/oitcode/cbswei.git`
 
 ## Rename the application name (Optional)
 
