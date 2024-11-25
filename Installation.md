@@ -1,12 +1,12 @@
 Once all the installation requirements have been met, follow the below steps to install khajanchi.
 
-## Clone khajanchi code.
+## Clone Samarium code.
 
-`git clone https://github.com/oitcode/cbswei.git`
+`git clone https://github.com/oitcode/samarium.git`
 
 ## Rename the application name (Optional)
 
-Rename Khajanchi if you wish to.
+Rename samarium if you wish to.
 
 `mv khajanchi project_name`
 
@@ -48,6 +48,10 @@ Give correct database name, database user and database password in the .env file
 ## Generate application key
 
 `php artisan key:generate`
+
+## Create storage links
+
+`php artisan storage:link`
 
 ## Launch the application
 
