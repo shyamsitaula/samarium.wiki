@@ -1,4 +1,4 @@
-Once all the installation steps are completed you can run the application. Go to the root of your khajanchi project and run the below command in terminal.
+Once all the installation steps are completed you can run the application. Go to the root of your samarium project and run the below command in terminal.
 
 `php artisan serve`
 
