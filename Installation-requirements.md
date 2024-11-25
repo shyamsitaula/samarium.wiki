@@ -1,6 +1,6 @@
 ## php dependencies 
 
-Following php dependencies must be installed in order to run khajanchi.
+Following php dependencies must be installed in order to run samarium.
 
 * PHP >= 7.2.5
 * BCMath PHP Extension
