@@ -8,9 +8,9 @@ Once all the installation requirements have been met, follow the below steps to 
 
 Rename samarium if you wish to.
 
-`mv khajanchi project_name`
+`mv samarium project_name`
 
-## cd into khajanchi directory
+## cd into samarium directory
 
 `cd project_name`
 
