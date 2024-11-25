@@ -10,4 +10,4 @@ This will run the development server which will serve the application. You can a
 
 ## Website
 
-127.0.0.1:8000/dashboard
+127.0.0.1:8000
