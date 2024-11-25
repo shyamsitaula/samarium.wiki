@@ -2,7 +2,7 @@
 
 Following php dependencies must be installed in order to run samarium.
 
-* PHP >= 7.2.5
+* PHP >= 8.1
 * BCMath PHP Extension
 * Ctype PHP Extension
 * Fileinfo PHP extension
