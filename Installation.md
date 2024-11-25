@@ -1,4 +1,4 @@
-Once all the installation requirements have been met, follow the below steps to install khajanchi.
+Once all the installation requirements have been met, follow the below steps to install Samarium.
 
 ## Clone Samarium code.
 
