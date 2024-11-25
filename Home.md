@@ -1,1 +1,1 @@
-Welcome to the khajanchi wiki!
+Welcome to the Samarium wiki!
